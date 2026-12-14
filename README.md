@@ -116,7 +116,7 @@ end
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=INFIINITY&show_icons=true&count_private=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=INFIINITY&show_icons=true&count_private=true&rank_icon=github&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=INFIINITY&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&border_radius=10" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com/?user=INFIINITY&theme=tokyonight&hide_border=true&border_radius=10&date_format=j%20M%5B%20Y%5D" alt="GitHub streak" />
