@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:1a1b27,55:24283b,100:3d59a1&text=Patrixon&fontColor=c0caf5&fontSize=72&fontAlignY=36&animation=fadeIn&desc=Lua%20Developer%20%E2%80%A2%20FiveM%20%E2%80%A2%20MTA%3ASA%20%E2%80%A2%20Roblox&descAlignY=58&descSize=20" width="100%" alt="Patrixon" />
 
 <a href="https://github.com/INFIINITY">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=7AA2F7&center=true&vCenter=true&width=640&lines=Lua+is+my+main+language;FiveM+resources+%E2%80%94+ESX+%2F+QBox+%2F+ox_lib;Building+AvantRPG+%E2%80%94+an+MTA%3ASA+roleplay+server;Roblox+games+in+Luau;NUI+interfaces+in+HTML+%2F+CSS+%2F+JS;Student+%40+Rzesz%C3%B3w+University+of+Technology" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=7AA2F7&center=true&vCenter=true&width=640&lines=Lua+is+my+main+language;FiveM+resources+%E2%80%94+ESX+%2F+QBox+%2F+ox_lib;Building+AvantRPG+%E2%80%94+an+MTA%3ASA+roleplay+server;Roblox+games+in+Luau;NUI+interfaces+in+HTML+%2F+CSS+%2F+JS;Student+%40+PRz" alt="Typing SVG" />
 </a>
 
 <p>
@@ -20,8 +20,7 @@
 ```lua
 local Patrixon = {
     role      = "Lua Developer",
-    location  = "Rzeszów, Poland",
-    education = "Rzeszów University of Technology (PRz)",
+    education = "Student @ PRz (Rzeszów University of Technology)",
     platforms = { "FiveM", "MTA:SA", "Roblox" },
 
     frameworks = { "ESX", "QBox", "ox_lib" },
