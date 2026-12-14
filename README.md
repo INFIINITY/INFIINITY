@@ -129,7 +129,7 @@ end
 
 <div align="center">
 
-<img src="https://github-trophies.vercel.app/?username=INFIINITY&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&margin-h=6&column=-1" alt="Trophies" />
+<img src="https://github-trophies.vercel.app/?username=INFIINITY&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&margin-h=6&column=7" alt="Trophies" />
 
 </div>
 
